@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- ══════════════════════════════════════════════════════════════════
+     SEO  —  REPLACE THE VALUES MARKED WITH  ⚠  BEFORE DEPLOYING
+     ══════════════════════════════════════════════════════════════════ -->
+<title>Rudresh Tiwari — Laravel Backend Developer</title>
+<meta name="description" content="Rudresh Tiwari is a Laravel backend developer building ERP systems, REST APIs and admin panels with Laravel and MySQL — including school ERP, CRM and payment integrations." />
+<meta name="author" content="Rudresh Tiwari" />
+<meta name="theme-color" content="#08090B" />
+
+<!-- ⚠ REPLACE: your final live URL (used by canonical + Open Graph) -->
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/portfolio/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Rudresh Tiwari" />
+<meta property="og:title" content="Rudresh Tiwari — Laravel Backend Developer" />
+<meta property="og:description" content="Building ERP systems, REST APIs and admin panels with Laravel and MySQL." />
+<!-- ⚠ REPLACE: absolute URL to your social preview image (1200×630) -->
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/portfolio/" />
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/portfolio/assets/og-image.svg" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Rudresh Tiwari — Laravel Backend Developer" />
+<meta name="twitter:description" content="Building ERP systems, REST APIs and admin panels with Laravel and MySQL." />
+<meta name="twitter:image" content="https://YOUR-USERNAME.github.io/portfolio/assets/og-image.svg" />
+
+<!-- Favicon -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;450;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+
+<!-- Structured data — ⚠ REPLACE the URLs with your real profiles -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rudresh Tiwari",
+  "jobTitle": "Laravel Backend Developer",
+  "url": "https://YOUR-USERNAME.github.io/portfolio/",
+  "worksFor": { "@type": "Organization", "name": "NMG Technology" },
+  "sameAs": [
+    "https://github.com/YOUR-USERNAME",
+    "https://www.linkedin.com/in/rudresh-tiwari-5a898623b/"
+  ],
+  "knowsAbout": ["PHP", "Laravel", "REST APIs", "MySQL", "Eloquent ORM", "Laravel Sanctum", "Database Design", "Razorpay Integration", "Git"]
+}
+</script>
+<style>
+.hero,#about,#experience,#projects{display:none!important}
+[data-reveal],[data-anim]{opacity:1!important;transform:none!important}
+.nav{position:static!important}
+</style>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Fine film grain — purely decorative -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" href="#home" aria-label="Rudresh Tiwari — home">
+      RT<span class="nav__logo-dot">.</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#home" class="nav__link is-active">Home</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#experience" class="nav__link">Experience</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#skills" class="nav__link">Skills</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="#contact" class="btn btn--ghost nav__cta">
+        Let's Talk <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <button class="burger" id="burger" type="button"
+              aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__progress" id="navProgress" aria-hidden="true"></div>
+</header>
+
+<!-- Mobile menu -->
+<div class="menu" id="mobile-menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Mobile">
+    <a href="#home"       class="menu__link"><span class="menu__num">01</span> Home</a>
+    <a href="#about"      class="menu__link"><span class="menu__num">02</span> About</a>
+    <a href="#experience" class="menu__link"><span class="menu__num">03</span> Experience</a>
+    <a href="#projects"   class="menu__link"><span class="menu__num">04</span> Projects</a>
+    <a href="#skills"     class="menu__link"><span class="menu__num">05</span> Skills</a>
+    <a href="#contact"    class="menu__link"><span class="menu__num">06</span> Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <!-- ⚠ VERIFY EMAIL — read from your resume PDF, double-check the spelling -->
+    <a href="mailto:rudershtiwari8@gmail.com">rudershtiwari8@gmail.com</a>
+    <div class="menu__socials">
+      <!-- ⚠ REPLACE: your profile URLs -->
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/rudresh-tiwari-5a898623b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <p class="status" data-anim="fade" data-delay="0">
+          <span class="status__dot" aria-hidden="true"></span>
+          Available for opportunities
+        </p>
+
+        <h1 class="hero__title">
+          <span class="mask"><span class="mask__i" data-anim="line" data-delay="1">Building digital</span></span>
+          <span class="mask"><span class="mask__i" data-anim="line" data-delay="2">experiences</span></span>
+          <span class="mask"><span class="mask__i" data-anim="line" data-delay="3">that <em>matter.</em></span></span>
+        </h1>
+
+        <p class="hero__lede" data-anim="fade" data-delay="5">
+          I'm Rudresh Tiwari, a Laravel backend developer focused on building reliable,
+          scalable and beautifully engineered web products.
+        </p>
+
+        <div class="hero__cta" data-anim="fade" data-delay="6">
+          <a href="#projects" class="btn btn--solid">View My Work</a>
+          <a href="#contact" class="btn btn--ghost">
+            Let's Talk <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- ⚠ Your core stack — edit freely -->
+        <ul class="hero__meta" data-anim="fade" data-delay="7">
+          <li>PHP</li><li>Laravel</li><li>MySQL</li><li>REST APIs</li>
+        </ul>
+      </div>
+
+      <!-- Code editor visual (decorative, CSS-built — no images) -->
+      <div class="hero__visual" data-anim="fade" data-delay="4">
+        <div class="editor" aria-hidden="true">
+          <div class="editor__bar">
+            <span class="editor__dots"><i></i><i></i><i></i></span>
+            <span class="editor__file">developer.js</span>
+          </div>
+          <pre class="editor__code"><code><span class="ln"></span><span class="k">const</span> <span class="v">developer</span> <span class="o">=</span> <span class="p">{</span>
+<span class="ln"></span>    <span class="a">name</span><span class="o">:</span> <span class="s">"Rudresh"</span><span class="p">,</span>
+<span class="ln"></span>    <span class="a">focus</span><span class="o">:</span> <span class="p">[</span>
+<span class="ln"></span>        <span class="s">"Backend"</span><span class="p">,</span>
+<span class="ln"></span>        <span class="s">"Frontend"</span><span class="p">,</span>
+<span class="ln"></span>        <span class="s">"Architecture"</span>
+<span class="ln"></span>    <span class="p">],</span>
+<span class="ln"></span>    <span class="a">mindset</span><span class="o">:</span> <span class="s">"Build. Learn. Improve."</span>
+<span class="ln"></span><span class="p">};</span><span class="caret"></span></code></pre>
+        </div>
+
+        <span class="chip chip--1" aria-hidden="true">Laravel</span>
+        <span class="chip chip--2" aria-hidden="true">PHP</span>
+        <span class="chip chip--3" aria-hidden="true">MySQL</span>
+        <span class="chip chip--4" aria-hidden="true">REST APIs</span>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#about" aria-label="Scroll to About">
+      <span aria-hidden="true">Scroll</span>
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="eyebrow" data-reveal><span>01</span> About</p>
+
+      <div class="about">
+        <!-- Left column sticks while the copy scrolls past it on desktop -->
+        <div class="about__lead">
+          <h2 class="h2 about__title" data-reveal>
+            I turn complex problems into <em>simple products.</em>
+          </h2>
+
+          <!-- ⚠ Quick facts — easy to keep current -->
+          <dl class="idcard" data-reveal data-delay="1">
+            <div class="idcard__row">
+              <dt>Role</dt>
+              <dd>Laravel Backend Developer</dd>
+            </div>
+            <div class="idcard__row">
+              <dt>Now</dt>
+              <dd>NMG Technology</dd>
+            </div>
+            <div class="idcard__row">
+              <dt>Focus</dt>
+              <dd>ERP · REST APIs · Integrations</dd>
+            </div>
+            <div class="idcard__row">
+              <dt>Based</dt>
+              <dd>India · Open to remote</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="about__body">
+          <p class="about__pull" data-reveal>
+            Good software is mostly good decisions.
+          </p>
+
+          <p data-reveal data-delay="1">
+            I'm a Laravel backend developer with hands-on experience building ERP systems,
+            REST APIs and admin panels. Most of my work has been on real production
+            software — school ERP and CRM platforms, APIs consumed by Flutter apps, and
+            payment modules that handle other people's money carefully.
+          </p>
+          <p data-reveal data-delay="2">
+            Before writing a line of code I try to understand the workflow behind the request,
+            the data it produces, and the people who will live with it every day. The
+            interesting work is in removing everything that isn't the answer.
+          </p>
+          <p data-reveal data-delay="3">
+            I care about the parts nobody sees in a demo — sane data models, predictable APIs,
+            readable code, and deploys that are boring on purpose. That's what makes a product
+            survive its second year.
+          </p>
+        </div>
+      </div>
+
+      <!-- What I actually do, across the stack -->
+      <div class="caps">
+        <article class="cap" data-reveal>
+          <span class="cap__n" aria-hidden="true">01</span>
+          <h3 class="cap__t">API Design</h3>
+          <p class="cap__d">Predictable REST endpoints, versioned and documented, that clients can build against without guessing.</p>
+        </article>
+        <article class="cap" data-reveal data-delay="1">
+          <span class="cap__n" aria-hidden="true">02</span>
+          <h3 class="cap__t">Backend Architecture</h3>
+          <p class="cap__d">Service-based structure and MVC done properly, so features have an obvious place to live.</p>
+        </article>
+        <article class="cap" data-reveal data-delay="2">
+          <span class="cap__n" aria-hidden="true">03</span>
+          <h3 class="cap__t">Database Design</h3>
+          <p class="cap__d">Normalised schemas, sensible indexes, and query optimisation before the data gets big enough to hurt.</p>
+        </article>
+        <article class="cap" data-reveal>
+          <span class="cap__n" aria-hidden="true">04</span>
+          <h3 class="cap__t">Auth &amp; Access Control</h3>
+          <p class="cap__d">Token-based authentication with Sanctum and role-based permissions that hold up under real use.</p>
+        </article>
+        <article class="cap" data-reveal data-delay="1">
+          <span class="cap__n" aria-hidden="true">05</span>
+          <h3 class="cap__t">Integrations</h3>
+          <p class="cap__d">Payment gateways, push notifications, email and file handling — wired up with verification and retries.</p>
+        </article>
+        <article class="cap" data-reveal data-delay="2">
+          <span class="cap__n" aria-hidden="true">06</span>
+          <h3 class="cap__t">Deployment</h3>
+          <p class="cap__d">Shipping to shared hosting and VPS, with releases that are repeatable and boring on purpose.</p>
+        </article>
+      </div>
+
+      <dl class="stats">
+        <div class="stat" data-reveal>
+          <dt class="stat__num">2+</dt>
+          <dd class="stat__label">Years Experience</dd>
+        </div>
+        <div class="stat" data-reveal data-delay="1">
+          <dt class="stat__num">15+</dt>
+          <dd class="stat__label">Projects &amp; Modules</dd>
+        </div>
+        <div class="stat" data-reveal data-delay="2">
+          <dt class="stat__num">∞</dt>
+          <dd class="stat__label">Things to Learn</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
+  <!--
+    Content below comes from your resume. To add a role, copy one
+    <li class="tl__item"> … </li> block and edit it.
+  -->
+  <section class="section section--alt" id="experience">
+    <div class="container">
+      <p class="eyebrow" data-reveal><span>02</span> Experience</p>
+      <h2 class="h2 section__title" data-reveal>Where I've been <em>building.</em></h2>
+
+      <ol class="tl">
+
+        <!-- ⚠ CURRENT ROLE — add your real start date and adjust the bullets
+             below to match what you actually own at NMG Technology. -->
+        <li class="tl__item" data-reveal>
+          <div class="tl__aside">
+            <span class="tl__date">2025 — Present</span>
+            <span class="tl__badge">Current</span>
+          </div>
+          <div class="tl__card">
+            <header class="tl__head">
+              <h3 class="tl__role">Laravel Developer</h3>
+              <p class="tl__company">NMG Technology</p>
+            </header>
+            <p class="tl__desc">
+              Building a complete Process Management product — one platform covering Help
+              Ticket, Recurring Task, Delegation and FMS, so an organisation can run its
+              day-to-day operations without stitching four tools together.
+            </p>
+            <ul class="tl__list">
+              <li>Develop the Help Ticket module — ticket lifecycle, assignment, priority and resolution tracking.</li>
+              <li>Build Recurring Task scheduling so routine work is generated and assigned automatically.</li>
+              <li>Implement the Delegation flow for handing over ownership with a clear audit trail.</li>
+              <li>Design the data model and REST APIs shared across every module.</li>
+              <li>Implement authentication, role-based permissions and access control.</li>
+              <li>Debug and optimise production queries and slow workflows.</li>
+            </ul>
+            <ul class="chips">
+              <li>Laravel</li><li>PHP</li><li>MySQL</li><li>REST APIs</li><li>Queues</li><li>Git</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl__item" data-reveal>
+          <div class="tl__aside">
+            <!-- ⚠ Confirm the end date -->
+            <span class="tl__date">Feb 2024 — 2025</span>
+          </div>
+          <div class="tl__card">
+            <header class="tl__head">
+              <h3 class="tl__role">Laravel Developer</h3>
+              <p class="tl__company">Digivity Technology Pvt. Ltd.</p>
+            </header>
+            <p class="tl__desc">
+              Backend development on ERP and custom CRM applications — building the APIs,
+              data models and admin modules behind products that are live with real users,
+              including Flutter mobile apps where the business needed them.
+            </p>
+            <ul class="tl__list">
+              <li>Designed and developed REST APIs consumed by Flutter mobile applications.</li>
+              <li>Implemented role-based access control and authentication using Laravel Sanctum.</li>
+              <li>Improved backend performance by optimising database queries and reducing unnecessary data processing.</li>
+              <li>Developed and maintained modules for fee management, attendance, payroll and reporting.</li>
+              <li>Integrated email notifications, file uploads, background job processing and Firebase push notifications.</li>
+              <li>Integrated the Razorpay payment gateway with secure order creation and payment verification workflows.</li>
+              <li>Worked closely with frontend and mobile teams to design secure, scalable APIs.</li>
+            </ul>
+            <ul class="chips">
+              <li>Laravel</li><li>PHP</li><li>MySQL</li><li>REST APIs</li><li>Sanctum</li><li>Razorpay</li><li>Firebase</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl__item" data-reveal>
+          <div class="tl__aside">
+            <span class="tl__date">Education</span>
+          </div>
+          <div class="tl__card">
+            <header class="tl__head">
+              <h3 class="tl__role">Diploma in Computer Science and Engineering</h3>
+              <!-- ⚠ OPTIONAL: add your institute name and years here -->
+              <p class="tl__company">Computer Science &amp; Engineering</p>
+            </header>
+            <p class="tl__desc">
+              Where the fundamentals came from — data structures, databases and the habit of
+              taking a system apart to understand how it actually works.
+            </p>
+            <ul class="chips">
+              <li>Data Structures</li><li>DBMS</li><li>OOP</li><li>Web Fundamentals</li>
+            </ul>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+  <!--
+    Projects are taken from your resume. For each card:
+      • ⚠ REPLACE the two links at the bottom (GitHub + Live Demo).
+      • For company work with no public repo, swap the <a> for the
+        commented-out <span class="card__na">Private repo</span> line.
+  -->
+  <section class="section" id="projects">
+    <div class="container">
+      <p class="eyebrow" data-reveal><span>03</span> Selected Work</p>
+
+      <div class="section__head" data-reveal>
+        <h2 class="h2 section__title">Things I've designed, built and <em>shipped.</em></h2>
+        <p class="section__count"><b>05</b> — Projects</p>
+      </div>
+
+      <div class="work">
+
+        <!-- ── Process Management Suite (flagship, current work) ──
+             ⚠ FMS is left unexpanded — spell it out if you want. -->
+        <article class="card card--wide card--feature" data-reveal>
+          <div class="card__media">
+            <span class="card__idx" aria-hidden="true">01</span>
+            <span class="card__view" aria-hidden="true">View project <i>↗</i></span>
+            <div class="mock" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>process.nmg.app/tickets</span></div>
+              <div class="mock__body mock--pm">
+                <aside class="mk-modules">
+                  <span class="mk-mod is-on">Help Ticket</span>
+                  <span class="mk-mod">Recurring</span>
+                  <span class="mk-mod">Delegation</span>
+                  <span class="mk-mod">FMS</span>
+                </aside>
+                <div class="mk-board">
+                  <div class="mk-col">
+                    <span class="mk-col-h">Open <em>4</em></span>
+                    <span class="mk-task mk-task--hi"><i></i><b></b></span>
+                    <span class="mk-task"><i></i><b></b></span>
+                    <span class="mk-task"><i></i><b></b></span>
+                    <span class="mk-task mk-task--hi"><i></i><b></b></span>
+                  </div>
+                  <div class="mk-col">
+                    <span class="mk-col-h">In Progress <em>3</em></span>
+                    <span class="mk-task mk-task--on"><i></i><b></b></span>
+                    <span class="mk-task"><i></i><b></b></span>
+                    <span class="mk-task mk-task--on"><i></i><b></b></span>
+                  </div>
+                  <div class="mk-col">
+                    <span class="mk-col-h">Done <em>9</em></span>
+                    <span class="mk-task mk-task--ok"><i></i><b></b></span>
+                    <span class="mk-task mk-task--ok"><i></i><b></b></span>
+                    <span class="mk-task mk-task--ok"><i></i><b></b></span>
+                    <span class="mk-task mk-task--ok"><i></i><b></b></span>
+                    <span class="mk-task mk-task--ok"><i></i><b></b></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card__body">
+            <p class="card__cat">Flagship · Process Management</p>
+            <h3 class="card__title">
+              <a class="card__link" href="#" target="_blank" rel="noopener noreferrer">
+                Process Management Suite
+                <span class="card__arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="card__desc">
+              The complete product I'm building at NMG Technology — Help Ticket, Recurring
+              Task, Delegation and FMS in one platform. Tickets move through a defined
+              lifecycle with assignment and priority, recurring work is generated on schedule
+              rather than remembered, and delegation hands over ownership with an audit trail
+              — all on one shared data model and one REST API.
+            </p>
+            <ul class="chips">
+              <li>Laravel</li><li>PHP</li><li>MySQL</li><li>REST APIs</li><li>Queues</li><li>RBAC</li>
+            </ul>
+            <div class="card__links">
+              <!-- ⚠ REPLACE or remove — company product, likely no public repo -->
+              <a href="#" target="_blank" rel="noopener noreferrer">Case Study</a>
+              <span class="card__na">Private repo</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── eSchool Cart ── -->
+        <article class="card card--wide card--flip" data-reveal>
+          <div class="card__media">
+            <span class="card__idx" aria-hidden="true">02</span>
+            <span class="card__view" aria-hidden="true">View project <i>↗</i></span>
+            <div class="mock" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>eschoolcart.com/shop</span></div>
+              <div class="mock__body mock--kart">
+                <!-- School search -->
+                <div class="mk-search">
+                  <span class="mk-search-ico"></span>
+                  <span class="mk-search-txt">Search your school…</span>
+                  <span class="mk-search-go"></span>
+                </div>
+                <!-- School chips -->
+                <div class="mk-schools">
+                  <span class="mk-school is-on">D.A.V. Public School</span>
+                  <span class="mk-school">St. Mary's</span>
+                  <span class="mk-school">Sunrise Academy</span>
+                </div>
+                <!-- Official uniform grid -->
+                <div class="mk-uniforms">
+                  <div class="mk-u"><span class="mk-u-img mk-u--shirt"></span><b></b><s></s></div>
+                  <div class="mk-u"><span class="mk-u-img mk-u--trouser"></span><b></b><s></s></div>
+                  <div class="mk-u"><span class="mk-u-img mk-u--blazer"></span><b></b><s></s></div>
+                  <div class="mk-u"><span class="mk-u-img mk-u--skirt"></span><b></b><s></s></div>
+                </div>
+                <!-- Cart bar -->
+                <div class="mk-bar">
+                  <span class="mk-bar-txt"></span>
+                  <span class="mk-bar-btn">Checkout</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card__body">
+            <p class="card__cat">Personal Project · E-commerce</p>
+            <h3 class="card__title">
+              <a class="card__link" href="#" target="_blank" rel="noopener noreferrer">
+                eSchool Cart
+                <span class="card__arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="card__desc">
+              A school uniform marketplace where parents search for their school, browse the
+              official uniform set and order it online — no more queuing at the shop before
+              term starts. A full multi-page storefront covering school search, catalog,
+              product detail, wishlist, cart, checkout and order confirmation, with account
+              and login flows on top. Hand-built in semantic HTML, CSS and vanilla JavaScript.
+            </p>
+            <ul class="chips">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Express</li><li>Responsive UI</li>
+            </ul>
+            <div class="card__links">
+              <!-- ⚠ REPLACE both links once it's pushed / deployed -->
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── Multi-Branch School ERP ── -->
+        <article class="card" data-reveal>
+          <div class="card__media">
+            <span class="card__idx" aria-hidden="true">03</span>
+            <span class="card__view" aria-hidden="true">View project <i>↗</i></span>
+            <div class="mock" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>erp.example.com/dashboard</span></div>
+              <div class="mock__body mock--dash">
+                <aside class="mk-side">
+                  <span class="mk-logo"></span>
+                  <span class="mk-nav is-on"></span><span class="mk-nav"></span>
+                  <span class="mk-nav"></span><span class="mk-nav"></span><span class="mk-nav"></span>
+                </aside>
+                <div class="mk-main">
+                  <div class="mk-tiles">
+                    <div class="mk-tile"><b></b><s></s></div>
+                    <div class="mk-tile"><b></b><s></s></div>
+                    <div class="mk-tile"><b></b><s></s></div>
+                  </div>
+                  <div class="mk-chart">
+                    <span style="--h:38%"></span><span style="--h:62%"></span><span style="--h:45%"></span>
+                    <span style="--h:80%"></span><span style="--h:55%"></span><span style="--h:92%"></span>
+                    <span style="--h:70%"></span><span style="--h:48%"></span>
+                  </div>
+                  <div class="mk-rows"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">ERP · Education</p>
+            <h3 class="card__title">
+              <a class="card__link" href="#" target="_blank" rel="noopener noreferrer">
+                Multi-Branch School ERP
+                <span class="card__arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="card__desc">
+              A Laravel and MySQL system running multiple school branches from centralised
+              dashboards — fee management, attendance tracking, late-fee logic and salary
+              deductions, all on one shared data model.
+            </p>
+            <ul class="chips">
+              <li>Laravel</li><li>MySQL</li><li>Eloquent ORM</li><li>Reporting</li>
+            </ul>
+            <div class="card__links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Case Study</a>
+              <span class="card__na">Private repo</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── IP Management System ── -->
+        <article class="card" data-reveal data-delay="1">
+          <div class="card__media">
+            <span class="card__idx" aria-hidden="true">04</span>
+            <span class="card__view" aria-hidden="true">View project <i>↗</i></span>
+            <div class="mock" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>ip.example.com/matters</span></div>
+              <div class="mock__body mock--flow">
+                <svg class="mk-wires" viewBox="0 0 300 160" preserveAspectRatio="none">
+                  <path d="M70 40 C 120 40, 110 80, 160 80" />
+                  <path d="M70 120 C 120 120, 110 80, 160 80" />
+                  <path d="M215 80 C 250 80, 245 44, 275 44" />
+                </svg>
+                <span class="mk-node mk-node--a">Filing</span>
+                <span class="mk-node mk-node--b">Client</span>
+                <span class="mk-node mk-node--c is-on">Status</span>
+                <span class="mk-node mk-node--d">Deadline</span>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">CRM · Legal</p>
+            <h3 class="card__title">
+              <a class="card__link" href="#" target="_blank" rel="noopener noreferrer">
+                IP Management System
+                <span class="card__arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="card__desc">
+              A Laravel and MySQL platform for managing Trademark, Design and Copyright client
+              data — application statuses, statutory deadlines and legal document handling in
+              one auditable place.
+            </p>
+            <ul class="chips">
+              <li>Laravel</li><li>MySQL</li><li>File Handling</li><li>Notifications</li>
+            </ul>
+            <div class="card__links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Case Study</a>
+              <span class="card__na">Private repo</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── Flutter ERP Mobile App ── -->
+        <article class="card card--wide card--flip" data-reveal>
+          <div class="card__media">
+            <span class="card__idx" aria-hidden="true">05</span>
+            <span class="card__view" aria-hidden="true">View project <i>↗</i></span>
+            <div class="mock mock--phone" aria-hidden="true">
+              <div class="mk-phone">
+                <span class="mk-notch"></span>
+                <div class="mk-screen">
+                  <div class="mk-appbar"><i></i><b></b></div>
+                  <div class="mk-list">
+                    <span class="mk-item is-on"><i></i><em></em></span>
+                    <span class="mk-item"><i></i><em></em></span>
+                    <span class="mk-item"><i></i><em></em></span>
+                    <span class="mk-item"><i></i><em></em></span>
+                  </div>
+                  <div class="mk-tabbar"><i class="is-on"></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="mk-api">
+                <p><span class="t-ok">GET</span> /api/v1/attendance</p>
+                <p><span class="t-ok">POST</span> /api/v1/remarks</p>
+                <p><span class="t-ok">POST</span> /api/v1/documents</p>
+                <p><span class="t-dim">Bearer</span> <span class="t-cursor"></span></p>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">Mobile · API Integration</p>
+            <h3 class="card__title">
+              <a class="card__link" href="#" target="_blank" rel="noopener noreferrer">
+                Flutter ERP Mobile App
+                <span class="card__arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="card__desc">
+              The mobile side of the ERP. I built and integrated the Laravel APIs behind it —
+              student remarks, attendance, document uploads and secure token-based
+              authentication, designed alongside the mobile team.
+            </p>
+            <ul class="chips">
+              <li>Laravel</li><li>REST APIs</li><li>Sanctum</li><li>Flutter</li><li>Firebase</li>
+            </ul>
+            <div class="card__links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Case Study</a>
+              <span class="card__na">Private repo</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <p class="eyebrow" data-reveal><span>04</span> Skills</p>
+      <h2 class="h2 section__title" data-reveal>The tools I <em>reach for.</em></h2>
+
+      <div class="skills">
+        <div class="skillset" data-reveal>
+          <h3 class="skillset__title"><span class="skillset__idx">01</span> Backend</h3>
+          <ul class="skillset__list">
+            <li>PHP</li>
+            <li>Laravel</li>
+            <li>REST APIs</li>
+            <li>Eloquent ORM</li>
+            <li>Laravel Sanctum</li>
+            <li>MVC Architecture</li>
+          </ul>
+        </div>
+
+        <div class="skillset" data-reveal data-delay="1">
+          <h3 class="skillset__title"><span class="skillset__idx">02</span> Frontend &amp; Mobile</h3>
+          <ul class="skillset__list">
+            <li>JavaScript</li>
+            <li>jQuery</li>
+            <li>Bootstrap</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Flutter (API Integration)</li>
+          </ul>
+        </div>
+
+        <div class="skillset" data-reveal data-delay="2">
+          <h3 class="skillset__title"><span class="skillset__idx">03</span> Data &amp; Tools</h3>
+          <ul class="skillset__list">
+            <li>MySQL</li>
+            <li>Database Design &amp; Optimisation</li>
+            <li>Git &amp; GitHub</li>
+            <li>Postman</li>
+            <li>Linux Basics</li>
+            <li>Hosting &amp; Deployment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PHILOSOPHY ═══════════════════════ -->
+  <section class="section" id="philosophy">
+    <div class="container">
+      <p class="eyebrow" data-reveal><span>05</span> Philosophy</p>
+      <h2 class="h2 section__title" data-reveal>How I like to <em>work.</em></h2>
+
+      <div class="principles">
+        <article class="principle" data-reveal>
+          <span class="principle__num" aria-hidden="true">01</span>
+          <h3 class="principle__title">Build with purpose</h3>
+          <p class="principle__text">
+            Solve the actual problem instead of adding unnecessary complexity. Every abstraction
+            should earn the cost of existing.
+          </p>
+        </article>
+
+        <article class="principle" data-reveal data-delay="1">
+          <span class="principle__num" aria-hidden="true">02</span>
+          <h3 class="principle__title">Keep learning</h3>
+          <p class="principle__text">
+            Technology changes constantly, so I continuously improve — reading source, rebuilding
+            things properly, and staying uncomfortable enough to grow.
+          </p>
+        </article>
+
+        <article class="principle" data-reveal data-delay="2">
+          <span class="principle__num" aria-hidden="true">03</span>
+          <h3 class="principle__title">Ship and improve</h3>
+          <p class="principle__text">
+            A product becomes better through iteration. Get something real in front of people,
+            measure it, and refine with evidence instead of guesses.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+  <section class="section section--contact" id="contact">
+    <div class="container">
+      <p class="eyebrow" data-reveal><span>06</span> Contact</p>
+
+      <div class="contact">
+        <div class="contact__intro">
+          <h2 class="h2" data-reveal>Have an idea? <em>Let's build it.</em></h2>
+          <p class="contact__text" data-reveal>
+            Open to full-time roles, freelance work and interesting collaborations. Tell me a
+            little about what you're building and I'll get back to you.
+          </p>
+
+          <ul class="contact__list" data-reveal>
+            <li>
+              <span class="contact__label">Email</span>
+              <!-- ⚠ VERIFY EMAIL — read from your resume PDF, double-check the spelling -->
+              <a href="mailto:rudershtiwari8@gmail.com">rudershtiwari8@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact__label">Phone</span>
+              <a href="tel:+919628908321">+91 96289 08321</a>
+            </li>
+            <li>
+              <span class="contact__label">GitHub</span>
+              <!-- ⚠ REPLACE -->
+              <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">/YOUR-USERNAME</a>
+            </li>
+            <li>
+              <span class="contact__label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/rudresh-tiwari-5a898623b/" target="_blank" rel="noopener noreferrer">/rudresh-tiwari</a>
+            </li>
+          </ul>
+        </div>
+
+        <!--
+          ══════════════════════════════════════════════════════════════════
+          CONTACT FORM — 100% STATIC, powered by FormSubmit (no backend).
+          ══════════════════════════════════════════════════════════════════
+          1. ⚠ REPLACE the email in `action` with your own address:
+                 https://formsubmit.co/YOUR_EMAIL
+          2. First submission triggers a one-time confirmation email from
+             FormSubmit — click the link in it to activate the form.
+          3. ⚠ REPLACE `_next` with the absolute URL of your thank-you page,
+             e.g. https://your-site.com/thanks.html
+          4. ⚠ EDIT `_subject` to whatever you want the email subject to be.
+          5. Prefer not to expose your email in the HTML? FormSubmit gives you
+             a hashed alias after the first submission — swap YOUR_EMAIL for it.
+          ══════════════════════════════════════════════════════════════════
+        -->
+        <form class="form" id="contactForm" novalidate
+              action="https://formsubmit.co/rudershtiwari8@gmail.com"
+              method="POST">
+
+          <!-- ── FormSubmit configuration (hidden) ── -->
+          <input type="hidden" name="_subject" value="New message from your portfolio site">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://YOUR-USERNAME.github.io/portfolio/thanks.html">
+          <!-- Honeypot: bots fill this, humans never see it -->
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" required autocomplete="name"
+                     placeholder="Your name" aria-describedby="err-name" />
+              <p class="field__err" id="err-name" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email"
+                     placeholder="you@company.com" aria-describedby="err-email" />
+              <p class="field__err" id="err-email" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="company">Company <span class="opt">(optional)</span></label>
+              <input id="company" name="company" type="text" autocomplete="organization"
+                     placeholder="Where you work" />
+            </div>
+
+            <div class="field">
+              <label for="project">Project type <span class="opt">(optional)</span></label>
+              <div class="select">
+                <select id="project" name="project_type">
+                  <option value="">Select one…</option>
+                  <option>Full-time role</option>
+                  <option>Freelance / Contract</option>
+                  <option>Laravel web application</option>
+                  <option>REST API / Backend work</option>
+                  <option>Something else</option>
+                </select>
+                <span class="select__caret" aria-hidden="true">▾</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required minlength="10"
+                      placeholder="What are you building?" aria-describedby="err-message"></textarea>
+            <p class="field__err" id="err-message" role="alert"></p>
+          </div>
+
+          <div class="form__foot">
+            <button class="btn btn--solid btn--lg" type="submit">
+              Send Message <span class="arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="form__note" id="formStatus" role="status" aria-live="polite">
+              Usually replies within a day or two.
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a class="footer__logo" href="#home">RT<span class="nav__logo-dot">.</span></a>
+      <p class="footer__tag">Designed &amp; built with intention.</p>
+    </div>
+
+    <nav class="footer__links" aria-label="Social">
+      <!-- ⚠ REPLACE all three -->
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/rudresh-tiwari-5a898623b/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="mailto:rudershtiwari8@gmail.com">Email <span class="arrow" aria-hidden="true">↗</span></a>
+    </nav>
+
+    <p class="footer__copy">© 2026 Rudresh Tiwari</p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ticketing &amp; Delegation — Project · Rudresh Tiwari</title>
+<meta name="description" content="Ticketing &amp; Delegation Management System: a client-facing Laravel platform for help tickets, recurring and multi-doer delegation, tasks, dashboards and reports. Built by Rudresh Tiwari at NMG Technologies." />
+<meta name="author" content="Rudresh Tiwari" />
+<meta name="theme-color" content="#06143D" />
+<!-- ⚠ REPLACE: your final live URL -->
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/portfolio/projects/ticketing-delegation.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Ticketing &amp; Delegation Management System — Rudresh Tiwari" />
+<meta property="og:description" content="A client-facing platform for getting work done inside an organisation. Requests come in as help tickets, work is delegated to one person or many, repeating work comes back on its own, and dashboards and reports show where everything stands." />
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/portfolio/projects/ticketing-delegation.html" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;450;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../style.css" />
+</head>
+
+<body class="cs cs--tkt">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Icon sprite. Brand logos from Simple Icons (CC0, simpleicons.org). -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="i-laravel" viewBox="0 0 24 24"><path fill="#FF2D20" d="M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"/></symbol>
+  <symbol id="i-php" viewBox="0 0 24 24"><path fill="#777BB4" d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></symbol>
+  <symbol id="i-mysql" viewBox="0 0 24 24"><path fill="#4479A1" d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><path fill="#F03C2E" d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></symbol>
+  <symbol id="i-postman" viewBox="0 0 24 24"><path fill="#FF6C37" d="M13.527.099C6.955-.744.942 3.9.099 10.473c-.843 6.572 3.8 12.584 10.373 13.428 6.573.843 12.587-3.801 13.428-10.374C24.744 6.955 20.101.943 13.527.099zm2.471 7.485a.855.855 0 0 0-.593.25l-4.453 4.453-.307-.307-.643-.643c4.389-4.376 5.18-4.418 5.996-3.753zm-4.863 4.861l4.44-4.44a.62.62 0 1 1 .847.903l-4.699 4.125-.588-.588zm.33.694l-1.1.238a.06.06 0 0 1-.067-.032.06.06 0 0 1 .01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074 0 0 1-.085-.039.072.072 0 0 1 .013-.093zm-3.646 6.058a.076.076 0 0 1-.069-.083.077.077 0 0 1 .022-.046h.002l.946-.946 1.222 1.222-2.123-.147zm2.425-1.256a.228.228 0 0 0-.117.256l.203.865a.125.125 0 0 1-.211.117h-.003l-.934-.934-.294-.295 3.762-3.758 1.82-.393.874.874c-1.255 1.102-2.971 2.201-5.1 3.268zm5.279-3.428h-.002l-.839-.839 4.699-4.125a.952.952 0 0 0 .119-.127c-.148 1.345-2.029 3.245-3.977 5.091zm3.657-6.46l-.003-.002a1.822 1.822 0 0 1 2.459-2.684l-1.61 1.613a.119.119 0 0 0 0 .169l1.247 1.247a1.817 1.817 0 0 1-2.093-.343zm2.578 0a1.714 1.714 0 0 1-.271.218h-.001l-1.207-1.207 1.533-1.533c.661.72.637 1.832-.054 2.522zM18.855 6.05a.143.143 0 0 0-.053.157.416.416 0 0 1-.053.45.14.14 0 0 0 .023.197.141.141 0 0 0 .084.03.14.14 0 0 0 .106-.05.691.691 0 0 0 .087-.751.138.138 0 0 0-.194-.033z"/></symbol>
+</svg>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" href="../index.html" aria-label="Rudresh Tiwari — home">
+      Rudresh Tiwari<span class="nav__logo-dot">.</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="../index.html#home" class="nav__link">Home</a>
+      <a href="../index.html#about" class="nav__link">About</a>
+      <a href="../index.html#experience" class="nav__link">Experience</a>
+      <a href="../index.html#projects" class="nav__link is-active" aria-current="page">Projects</a>
+      <a href="../index.html#skills" class="nav__link">Skills</a>
+      <a href="../index.html#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="../index.html#contact" class="btn btn--ghost nav__cta">
+        Let's Talk <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <button class="burger" id="burger" type="button"
+              aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__progress" id="navProgress" aria-hidden="true"></div>
+</header>
+
+<div class="menu" id="mobile-menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Mobile">
+    <a href="../index.html#home" class="menu__link"><span class="menu__num">01</span> Home</a>
+    <a href="../index.html#about" class="menu__link"><span class="menu__num">02</span> About</a>
+    <a href="../index.html#experience" class="menu__link"><span class="menu__num">03</span> Experience</a>
+    <a href="../index.html#projects" class="menu__link"><span class="menu__num">04</span> Projects</a>
+    <a href="../index.html#skills" class="menu__link"><span class="menu__num">05</span> Skills</a>
+    <a href="../index.html#contact" class="menu__link"><span class="menu__num">06</span> Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="mailto:rudershtiwari8@gmail.com">rudershtiwari8@gmail.com</a>
+    <div class="menu__socials">
+      <!-- ⚠ REPLACE: your GitHub URL -->
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/rudresh-tiwari-5a898623b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="../assets/Rudresh_Tiwari_Resume.pdf" download="Rudresh_Tiwari_Resume.pdf">Resume (PDF)</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="cs-hero cs-hero--solo">
+    <div class="container">
+      <nav class="cs-crumbs" aria-label="Breadcrumb" data-anim="fade" data-delay="0">
+        <a href="../index.html#projects"><span aria-hidden="true">←</span> Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Ticketing &amp; Delegation</span>
+      </nav>
+
+      <div class="cs-hero__grid">
+        <div>
+          <p class="card__cat" data-anim="fade" data-delay="1">Professional Project · Workflow</p>
+          <h1 class="cs-title" data-anim="fade" data-delay="2">Ticketing &amp; Delegation Management System</h1>
+          <p class="cs-lede" data-anim="fade" data-delay="3">A client-facing platform for getting work done inside an organisation. Requests come in as help tickets, work is delegated to one person or many, repeating work comes back on its own, and dashboards and reports show where everything stands.</p>
+          <div class="cs-actions" data-anim="fade" data-delay="4">
+          <a class="btn btn--solid" href="../index.html#contact">Ask me about it <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn--ghost" href="../index.html#projects">All projects</a>
+          </div>
+          <dl class="cs-facts" data-anim="fade" data-delay="5">
+          <div><dt>Role</dt><dd>Laravel developer</dd></div>
+          <div><dt>Company</dt><dd>NMG Technologies Pvt. Ltd.</dd></div>
+          <div><dt>Type</dt><dd>Client-facing platform</dd></div>
+          <div><dt>Period</dt><dd>Apr 2026 — present</dd></div>
+          </dl>
+        </div>
+
+        <!-- The stack orbiting a card about the product (decorative) -->
+        <div class="cs-hero__visual" data-anim="fade" data-delay="5" aria-hidden="true">
+          <div class="orbit">
+            <div class="orbit__ring orbit__ring--outer">
+              <span class="orbit__arm" style="--a: -90deg"><span class="orbit__bubble" title="Laravel"><svg aria-hidden="true"><use href="#i-laravel"/></svg></span></span>
+              <span class="orbit__arm" style="--a: -18deg"><span class="orbit__bubble" title="PHP"><svg aria-hidden="true"><use href="#i-php"/></svg></span></span>
+              <span class="orbit__arm" style="--a: 54deg"><span class="orbit__bubble" title="MySQL"><svg aria-hidden="true"><use href="#i-mysql"/></svg></span></span>
+              <span class="orbit__arm" style="--a: 126deg"><span class="orbit__bubble" title="Git"><svg aria-hidden="true"><use href="#i-git"/></svg></span></span>
+              <span class="orbit__arm" style="--a: 198deg"><span class="orbit__bubble" title="Postman"><svg aria-hidden="true"><use href="#i-postman"/></svg></span></span>
+            </div>
+            <div class="orbit__ring orbit__ring--inner"></div>
+            <div class="pcard">
+              <span class="pcard__avatar pcard__avatar--icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
+              <path d="M13 5v2" /><path d="M13 11v2" /><path d="M13 17v2" />
+              <path d="m6.5 12 1.5 1.5L10.5 11" />
+            </svg></span>
+              <p class="pcard__name">Ticketing &amp; Delegation</p>
+              <ul class="pcard__chips"><li>Help Ticket</li><li>Recurring</li><li>Multi-Doer</li><li>Tasks</li><li>Reports</li></ul>
+              <p class="pcard__status">Apr 2026 — present</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-body">
+    <div class="container">
+      <div class="cs-body__grid">
+        <aside class="cs-toc" aria-label="On this page">
+          <p class="cs-toc__label">On this page</p>
+          <ol>
+            <li><a href="#overview"><span>01</span>Overview</a></li>
+            <li><a href="#role"><span>02</span>What I did</a></li>
+            <li><a href="#features"><span>03</span>What's inside</a></li>
+            <li><a href="#engineering"><span>04</span>Under the hood</a></li>
+            <li><a href="#stack"><span>05</span>Tech stack</a></li>
+            <li><a href="#screens"><span>06</span>Screens</a></li>
+          </ol>
+        </aside>
+
+        <div class="cs-content">
+          <section class="cs-section" id="overview" aria-labelledby="h-overview">
+            <h2 class="cs-h2" id="h-overview" data-reveal><span>01</span>Overview</h2>
+            <div class="cs-prose" data-reveal>
+            <p>Work that lives in chats and spreadsheets gets lost. This platform gives each client organisation one place to raise requests, hand out tasks and follow them through to done.</p>
+            <p>I build and maintain it at NMG Technologies — its modules, APIs and background processing — for client organisations that use it every day.</p>
+            </div>
+          </section>
+
+          <section class="cs-section" id="role" aria-labelledby="h-role">
+            <h2 class="cs-h2" id="h-role" data-reveal><span>02</span>What I did</h2>
+            <ul class="proj__points cs-points" data-reveal>
+            <li>Developed and maintained the platform with PHP, Laravel, MySQL and REST APIs.</li>
+            <li>Implemented Help Ticket, Recurring Delegation, Multi-Doer Delegation, Task Management and workflow automation.</li>
+            <li>Built dashboard, delegation, task management, reporting and export workflows for client organisations.</li>
+            <li>Implemented email automation, notifications, permissions, user limits and background job processing.</li>
+            </ul>
+          </section>
+
+          <section class="cs-section" id="features" aria-labelledby="h-features">
+            <h2 class="cs-h2" id="h-features" data-reveal><span>03</span>What's inside</h2>
+            <div class="cs-features">
+            <article class="cs-feature" data-reveal data-delay="0">
+              <span class="cs-feature__no">01</span>
+              <h3>Help Ticket</h3>
+              <p>Requests raised as tickets, assigned to the right person and tracked until they are closed.</p>
+            </article>
+            <article class="cs-feature" data-reveal data-delay="1">
+              <span class="cs-feature__no">02</span>
+              <h3>Recurring Delegation</h3>
+              <p>Work that repeats is delegated once and comes back on its schedule.</p>
+            </article>
+            <article class="cs-feature" data-reveal data-delay="0">
+              <span class="cs-feature__no">03</span>
+              <h3>Multi-Doer Delegation</h3>
+              <p>One task handed to several people, each responsible for their part.</p>
+            </article>
+            <article class="cs-feature" data-reveal data-delay="1">
+              <span class="cs-feature__no">04</span>
+              <h3>Task Management</h3>
+              <p>Every task with an owner and a status, in one shared list.</p>
+            </article>
+            <article class="cs-feature" data-reveal data-delay="0">
+              <span class="cs-feature__no">05</span>
+              <h3>Dashboards &amp; reports</h3>
+              <p>Where work stands across the organisation, with exports.</p>
+            </article>
+            <article class="cs-feature" data-reveal data-delay="1">
+              <span class="cs-feature__no">06</span>
+              <h3>Access &amp; limits</h3>
+              <p>Permissions by role, and user limits for each client organisation.</p>
+            </article>
+            </div>
+          </section>
+
+          <section class="cs-section" id="engineering" aria-labelledby="h-engineering">
+            <h2 class="cs-h2" id="h-engineering" data-reveal><span>04</span>Under the hood</h2>
+            <div class="cs-eng">
+            <div class="cs-eng__item" data-reveal>
+              <h3>Background processing</h3>
+              <p>Emails and notifications go out through Laravel queues and jobs, so nobody waits on them while they work.</p>
+            </div>
+            <div class="cs-eng__item" data-reveal>
+              <h3>Secure APIs</h3>
+              <p>REST APIs with Laravel Sanctum authentication and role-based access control.</p>
+            </div>
+            <div class="cs-eng__item" data-reveal>
+              <h3>Faster queries</h3>
+              <p>MySQL queries and backend processes optimised to cut out unnecessary data processing.</p>
+            </div>
+            <div class="cs-eng__item" data-reveal>
+              <h3>Production support</h3>
+              <p>Investigating and fixing production issues, API bugs and workflow problems as client requirements change.</p>
+            </div>
+            </div>
+          </section>
+
+          <section class="cs-section" id="stack" aria-labelledby="h-stack">
+            <h2 class="cs-h2" id="h-stack" data-reveal><span>05</span>Tech stack</h2>
+            <dl class="cs-stack" data-reveal>
+            <div><dt>Backend</dt><dd><ul class="chips"><li>Laravel</li><li>PHP</li><li>REST APIs</li><li>Sanctum</li></ul></dd></div>
+            <div><dt>Database</dt><dd><ul class="chips"><li>MySQL</li></ul></dd></div>
+            <div><dt>Processing</dt><dd><ul class="chips"><li>Queues</li><li>Jobs</li><li>Notifications</li><li>Email automation</li></ul></dd></div>
+            <div><dt>Tools</dt><dd><ul class="chips"><li>Git</li><li>Postman</li></ul></dd></div>
+            </dl>
+          </section>
+
+          <section class="cs-section" id="screens" aria-labelledby="h-screens">
+            <h2 class="cs-h2" id="h-screens"><span>06</span>Screens</h2>
+            <div class="cs-note" data-reveal>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /></svg>
+              <p>This is client work at NMG Technologies, so its code and screens stay private. Happy to walk through how it works in a call.</p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="cs-pager" aria-label="More projects">
+    <div class="container cs-pager__grid">
+      <a class="cs-pager__link" href="clinic-management.html" rel="prev">
+        <span class="cs-pager__dir"><span aria-hidden="true">←</span> Previous project</span>
+        <span class="cs-pager__name">Clinic Management System</span>
+      </a>
+      <a class="cs-pager__link cs-pager__link--next" href="school-erp.html" rel="next">
+        <span class="cs-pager__dir">Next project <span aria-hidden="true">→</span></span>
+        <span class="cs-pager__name">School ERP</span>
+      </a>
+    </div>
+  </nav>
+
+  <section class="cs-cta">
+    <div class="container">
+      <h2 class="h2">Building something <em>similar?</em></h2>
+      <p>I'm open to full stack and backend roles, and to freelance Laravel work.</p>
+      <div class="cs-actions">
+        <a class="btn btn--solid btn--lg" href="../index.html#contact">Let's talk <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn btn--ghost btn--lg" href="../index.html#projects">All projects</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a class="footer__logo" href="../index.html">Rudresh Tiwari<span class="nav__logo-dot">.</span></a>
+      <p class="footer__tag">Designed &amp; built with intention.</p>
+    </div>
+
+    <nav class="footer__links" aria-label="Social">
+      <!-- ⚠ REPLACE the GitHub URL -->
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/rudresh-tiwari-5a898623b/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="../assets/Rudresh_Tiwari_Resume.pdf" download="Rudresh_Tiwari_Resume.pdf">Resume <span class="arrow" aria-hidden="true">↓</span></a>
+      <a href="mailto:rudershtiwari8@gmail.com">Email <span class="arrow" aria-hidden="true">↗</span></a>
+    </nav>
+
+    <p class="footer__copy">© 2026 Rudresh Tiwari</p>
+  </div>
+</footer>
+
+<script src="../script.js" defer></script>
+</body>
+</html>

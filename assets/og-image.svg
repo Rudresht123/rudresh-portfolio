@@ -1,0 +1,53 @@
+<!--
+  Social preview placeholder — 1200×630.
+  Most platforms (LinkedIn, X, WhatsApp) do NOT render SVG previews.
+  Open this in a browser, screenshot it at 1200×630, save as og-image.png,
+  then point the og:image / twitter:image tags in index.html at the PNG.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Same deep-blue band as the site's hero -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.75">
+      <stop offset="0%"   stop-color="#06143D"/>
+      <stop offset="50%"  stop-color="#0B2670"/>
+      <stop offset="100%" stop-color="#143FAE"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="0.9" cy="0.05" r="0.7">
+      <stop offset="0%"   stop-color="#60A5FA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="em" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#DCEBFF"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0 H0 V60" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#bloom)"/>
+
+  <g font-family="Inter Tight, Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <!-- Logo -->
+    <text x="88" y="128" font-size="42" font-weight="600" letter-spacing="-1.4" fill="#FFFFFF">Rudresh Tiwari<tspan fill="#93C5FD">.</tspan></text>
+
+    <!-- Availability pill -->
+    <rect x="88" y="228" width="286" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.32"/>
+    <circle cx="112" cy="248" r="4.5" fill="#93C5FD"/>
+    <text x="128" y="254" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="0.6" fill="#DCEBFF">Available for opportunities</text>
+
+    <!-- Headline -->
+    <text x="86" y="352" font-size="74" font-weight="500" letter-spacing="-3.2" fill="#FFFFFF">Building digital experiences</text>
+    <text x="86" y="432" font-size="74" font-weight="500" letter-spacing="-3.2" fill="#FFFFFF">that <tspan font-family="Instrument Serif, Georgia, serif" font-style="italic" font-weight="400" letter-spacing="-1" fill="url(#em)">matter.</tspan></text>
+
+    <!-- Name / role -->
+    <text x="88" y="518" font-size="26" font-weight="500" fill="#FFFFFF">Full Stack Developer</text>
+
+    <!-- Stack -->
+    <text x="88" y="562" font-family="JetBrains Mono, Consolas, monospace" font-size="16" letter-spacing="2.4" fill="#B4C6EC">
+      LARAVEL · REACT.JS · MYSQL · REST APIS · FLUTTER
+    </text>
+  </g>
+</svg>

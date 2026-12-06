@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# ⚠ REPLACE with your live domain
+Sitemap: https://YOUR-USERNAME.github.io/portfolio/sitemap.xml
