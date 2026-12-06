@@ -1,6 +1,7 @@
 /* ══════════════════════════════════════════════════════════════════════
    Rudresh Tiwari — Portfolio
    Vanilla JS. No dependencies, no build step, no backend.
+   (The contact form is in contact-form.js, which uses jQuery.)
    ══════════════════════════════════════════════════════════════════════ */
 (function () {
   "use strict";
@@ -204,119 +205,8 @@
     });
   }
 
-  /* ── 9. Contact form validation ────────────────────────────────────
-     The form posts straight to FormSubmit — this only guards against
-     sending obviously incomplete messages and gives friendly errors.  */
-  var form   = $("#contactForm");
-  var status = $("#formStatus");
-
-  if (form) {
-    // After sending, FormSubmit redirects to `_next`. Point it at thanks.html
-    // beside this page, so the redirect works on any domain without editing.
-    // (Without JavaScript, FormSubmit shows its own thank-you page instead.)
-    if (/^https?:$/.test(window.location.protocol)) {
-      var next = document.createElement("input");
-      next.type  = "hidden";
-      next.name  = "_next";
-      next.value = new URL("thanks.html", window.location.href).href;
-      form.appendChild(next);
-    }
-
-    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-    var rules = {
-      name: function (v) {
-        if (!v) return "Please tell me your name.";
-        if (v.length < 2) return "That looks a little short.";
-        return "";
-      },
-      email: function (v) {
-        if (!v) return "I'll need an email to reply to.";
-        if (!EMAIL_RE.test(v)) return "That doesn't look like a valid email address.";
-        return "";
-      },
-      message: function (v) {
-        if (!v) return "Let me know what you're working on.";
-        if (v.length < 10) return "A few more words would help — at least 10 characters.";
-        return "";
-      }
-    };
-
-    function fieldOf(input) { return input.closest(".field"); }
-
-    function setError(input, message) {
-      var field = fieldOf(input);
-      var errEl = $("#err-" + input.id);
-
-      if (message) {
-        field.classList.add("has-error");
-        input.setAttribute("aria-invalid", "true");
-        if (errEl) errEl.textContent = message;
-      } else {
-        field.classList.remove("has-error");
-        input.removeAttribute("aria-invalid");
-        if (errEl) errEl.textContent = "";
-      }
-      return !message;
-    }
-
-    function validateField(input) {
-      var rule = rules[input.id];
-      if (!rule) return true;
-      return setError(input, rule(input.value.trim()));
-    }
-
-    // Validate on blur; clear the error as soon as they start fixing it
-    Object.keys(rules).forEach(function (id) {
-      var input = document.getElementById(id);
-      if (!input) return;
-
-      input.addEventListener("blur", function () { validateField(input); });
-      input.addEventListener("input", function () {
-        if (fieldOf(input).classList.contains("has-error")) validateField(input);
-      });
-    });
-
-    form.addEventListener("submit", function (e) {
-      var firstInvalid = null;
-
-      Object.keys(rules).forEach(function (id) {
-        var input = document.getElementById(id);
-        if (!input) return;
-        if (!validateField(input) && !firstInvalid) firstInvalid = input;
-      });
-
-      if (firstInvalid) {
-        e.preventDefault();
-        status.textContent = "Please fix the highlighted fields and try again.";
-        status.classList.add("is-error");
-        status.classList.remove("is-ok");
-        firstInvalid.focus();
-        return;
-      }
-
-      // Valid — let the browser POST to FormSubmit normally.
-      status.textContent = "Sending your message…";
-      status.classList.remove("is-error");
-      status.classList.add("is-ok");
-
-      var submitBtn = $("button[type='submit']", form);
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.style.opacity = ".65";
-      }
-    });
-
-    // Coming back with the Back button restores this page from the cache,
-    // with the button still disabled. Reset it so the form works again.
-    window.addEventListener("pageshow", function (e) {
-      if (!e.persisted) return;
-      var btn = $("button[type='submit']", form);
-      if (btn) { btn.disabled = false; btn.style.opacity = ""; }
-      status.textContent = "Usually replies within a day or two.";
-      status.classList.remove("is-ok", "is-error");
-    });
-  }
+  /* ── 9. Contact form ──────────────────────────────────────────────
+     Validation and sending (jQuery + AJAX) live in contact-form.js.   */
 
   /* ── 10. Smooth scroll fallback for browsers without CSS support ──── */
   if (!("scrollBehavior" in document.documentElement.style)) {

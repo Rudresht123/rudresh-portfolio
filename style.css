@@ -2313,6 +2313,43 @@ a:hover > .arrow { transform: translate(2px, -2px); }
 .form__note { font-size: .82rem; color: var(--faint); }
 .form__note.is-error { color: #c9372c; }
 .form__note.is-ok    { color: var(--accent); }
+.form .btn.is-loading { opacity: .65; cursor: progress; }
+
+/* Sent: a thank-you panel takes the place of the fields (contact-form.js) */
+.form.is-sent { justify-content: center; }
+.form.is-sent > :not(.form__done) { display: none; }
+.form__done {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .85rem;
+  padding: 1.5rem .5rem;
+  text-align: center;
+}
+.form__done[hidden] { display: none; }
+.form__done-icon {
+  display: grid;
+  place-items: center;
+  width: 76px; height: 76px;
+  margin-bottom: .35rem;
+  border-radius: 50%;
+  background: var(--grad);
+  color: #fff;
+  box-shadow: 0 0 0 9px rgba(var(--p-rgb), .1), 0 20px 36px -14px rgba(var(--p-rgb), .9);
+  animation: done-pop .5s var(--ease) both;
+}
+.form__done-icon svg { width: 36px; height: 36px; }
+.form__done h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -.03em;
+  line-height: 1.15;
+  outline: none;
+}
+.form__done p { max-width: 36ch; color: var(--muted); text-wrap: pretty; }
+.form__done .btn { margin-top: .5rem; }
+@keyframes done-pop { from { transform: scale(.6); opacity: 0; } }
 
 /* ── 12. FOOTER ──────────────────────────────────────────────────────── */
 .footer {

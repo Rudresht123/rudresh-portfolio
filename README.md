@@ -16,7 +16,7 @@ architecture, tech stack and all screens), opened by clicking the project.
 ```text
 PortFolio/
 ├── index.html          # The entire site (all sections, semantic HTML)
-├── thanks.html         # Post-submit thank-you page (FormSubmit redirects here)
+├── thanks.html         # Thank-you page, only for visitors without JavaScript
 ├── projects/           # One detail page per project
 │   ├── ekbhaktisetu.html
 │   ├── eschoolkart.html
@@ -24,8 +24,8 @@ PortFolio/
 │   ├── ticketing-delegation.html
 │   └── school-erp.html
 ├── style.css           # All styling — design tokens at the top
-├── script.js           # Vanilla JS: nav, reveal animations, menu, screenshot lightbox,
-│                       #   form validation
+├── script.js           # Vanilla JS: nav, reveal animations, menu, screenshot lightbox
+├── contact-form.js     # jQuery: form validation + sending with AJAX (no redirect)
 ├── assets/
 │   ├── favicon.svg     # Browser tab icon ("RT.")
 │   ├── og-image.svg    # Social preview placeholder (export to PNG — see §5)
@@ -102,8 +102,9 @@ If one of them gets a public URL, replace the label with an `<a>` like EkBhaktiS
 
 ## 3. Setting up the contact form (FormSubmit)
 
-The form posts directly to [FormSubmit](https://formsubmit.co) — a free service that
-emails you the submission. **No backend, no API key, no account required.**
+The form is sent to [FormSubmit](https://formsubmit.co) — a free service that
+emails you the submission. `contact-form.js` sends it with jQuery AJAX, so visitors
+stay on the page and see a thank-you panel inside the form card. **No backend, no API key, no account required.**
 Messages currently go to **rudershtiwari8@gmail.com**.
 
 1. To use another address, replace the email in the form's `action` (see §2A).
@@ -119,7 +120,7 @@ Messages currently go to **rudershtiwari8@gmail.com**.
 | Field | Purpose | Change it? |
 | --- | --- | --- |
 | `_subject` | Subject line of the email you receive | ⚠ Edit to taste |
-| `_next` | Where to go after sending. `script.js` adds it, pointing at `thanks.html` on the current domain | Nothing to do |
+| `_next` | Only without JavaScript: where FormSubmit redirects after sending (`https://rudresht123.github.io/rudresh-portfolio/thanks.html`). Left out of the AJAX request | Update if the live URL changes |
 | `_template` | `table` — formats the email nicely | Leave as is |
 | `_captcha` | `false` — skips the reCAPTCHA step | Set `true` if you get spam |
 | `_honey` | Invisible bot trap | Leave as is |
@@ -129,8 +130,9 @@ Messages currently go to **rudershtiwari8@gmail.com**.
 
 ### Validation
 
-`script.js` validates name, email and message before submitting, shows friendly
+`contact-form.js` validates name, email and message before sending, shows friendly
 inline errors, focuses the first invalid field and announces status via `aria-live`.
+It loads jQuery from `assets/vendor/jquery-3.7.1.min.js` (official build, MIT).
 If JS is disabled, the browser's native `required` attributes still apply.
 
 ---

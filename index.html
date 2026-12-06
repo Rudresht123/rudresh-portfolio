@@ -1036,8 +1036,9 @@
           CONTACT FORM — 100% STATIC, powered by FormSubmit (no backend).
           Messages are emailed to rudershtiwari8@gmail.com.
           1. First submission triggers a one-time confirmation email — click it to activate.
-          2. After sending, visitors land on thanks.html: script.js adds the `_next`
-             field from the page's own address, so it works on any domain.
+          2. contact-form.js (jQuery) sends it with AJAX: the visitor stays on this page
+             and #formDone shows the thank-you. Without JavaScript the browser posts
+             the form normally and FormSubmit redirects to `_next` (thanks.html).
           3. Optional: swap the email in `action` for FormSubmit's hashed alias.
         -->
         <form class="form" id="contactForm" novalidate
@@ -1047,6 +1048,8 @@
           <input type="hidden" name="_subject" value="New message from your portfolio site">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
+          <!-- Only used without JavaScript: where FormSubmit redirects after sending -->
+          <input type="hidden" name="_next" value="https://rudresht123.github.io/rudresh-portfolio/thanks.html">
           <!-- Honeypot: bots fill this, humans never see it -->
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
 
@@ -1105,6 +1108,14 @@
             <p class="form__note" id="formStatus" role="status" aria-live="polite">
               Usually replies within a day or two.
             </p>
+          </div>
+
+          <!-- Shown by contact-form.js once the message is sent -->
+          <div class="form__done" id="formDone" hidden>
+            <span class="form__done-icon" aria-hidden="true"><svg><use href="#g-check"/></svg></span>
+            <h3 tabindex="-1">Message sent<span id="formDoneName"></span>!</h3>
+            <p>Thanks for reaching out — it's in my inbox now. I usually reply within a day or two.</p>
+            <button class="btn btn--ghost" type="button" id="formAgain">Send another message</button>
           </div>
         </form>
       </div>
@@ -1169,5 +1180,8 @@
 </div>
 
 <script src="script.js" defer></script>
+<!-- jQuery only powers the contact form -->
+<script src="assets/vendor/jquery-3.7.1.min.js" defer></script>
+<script src="contact-form.js" defer></script>
 </body>
 </html>
