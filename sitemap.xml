@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- ⚠ REPLACE every https://YOUR-USERNAME.github.io/portfolio/ with your live URL -->
+<!-- Live URL: the portfolio link on the resume -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR-USERNAME.github.io/portfolio/</loc>
+    <loc>https://rudresht123.github.io/rudresh-portfolio/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://YOUR-USERNAME.github.io/portfolio/projects/ekbhaktisetu.html</loc>
+    <loc>https://rudresht123.github.io/rudresh-portfolio/projects/ekbhaktisetu.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://YOUR-USERNAME.github.io/portfolio/projects/eschoolkart.html</loc>
+    <loc>https://rudresht123.github.io/rudresh-portfolio/projects/eschoolkart.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://YOUR-USERNAME.github.io/portfolio/projects/clinic-management.html</loc>
+    <loc>https://rudresht123.github.io/rudresh-portfolio/projects/clinic-management.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://YOUR-USERNAME.github.io/portfolio/projects/ticketing-delegation.html</loc>
+    <loc>https://rudresht123.github.io/rudresh-portfolio/projects/ticketing-delegation.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://YOUR-USERNAME.github.io/portfolio/projects/school-erp.html</loc>
+    <loc>https://rudresht123.github.io/rudresh-portfolio/projects/school-erp.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

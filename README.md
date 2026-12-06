@@ -67,14 +67,14 @@ it, update all **4 places**:
 
 Find-and-replace across `index.html` is the fastest way.
 
-### ⚠ B. Your GitHub username
+### ✓ B. Your GitHub username
 
-Search `YOUR-USERNAME` in `index.html`, `robots.txt` and `sitemap.xml` and replace with
-your real GitHub handle. LinkedIn is already wired to your real profile.
+Set to `rudresht123` everywhere (nav, contact section, footer, JSON-LD). LinkedIn is wired to
+your real profile too.
 
-### ⚠ C. Your live URL
+### ✓ C. Your live URL
 
-Once deployed, replace `https://YOUR-USERNAME.github.io/portfolio/` in:
+Set to `https://rudresht123.github.io/rudresh-portfolio/` (the portfolio link on your resume). If the site ever moves, replace it in:
 
 - `index.html` → `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, JSON-LD `url`
 - every page in `projects/` → `<link rel="canonical">` and `og:url`
@@ -145,17 +145,17 @@ git init
 git add .
 git commit -m "Portfolio site"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/portfolio.git
+git remote add origin https://github.com/rudresht123/rudresh-portfolio.git
 git push -u origin main
 ```
 
 Then on GitHub: **Settings → Pages → Build and deployment**
 → Source: `Deploy from a branch` → Branch: `main` / `(root)` → **Save**.
 
-Live in ~1 minute at `https://YOUR-USERNAME.github.io/portfolio/`.
+Live in ~1 minute at `https://rudresht123.github.io/rudresh-portfolio/`.
 
 > The `.nojekyll` file is already included so GitHub serves your files as-is.
-> **Want `username.github.io` instead?** Name the repo exactly `YOUR-USERNAME.github.io`.
+> **Want `username.github.io` instead?** Name the repo exactly `rudresht123.github.io`.
 
 ### Netlify
 
